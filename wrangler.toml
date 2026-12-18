@@ -1,4 +1,4 @@
-name = "b2-audio-proxy"
+name = "b2-audio-proxy-5"
 main = "index.js"
 compatibility_date = "2024-01-01"
 
